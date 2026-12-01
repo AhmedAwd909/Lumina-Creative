@@ -1,0 +1,321 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #fcf5e9;
+    --dark-color: #333;
+    --container-normal:1100px;
+    --container-wide:1400px;
+    --container-narrow:900px;
+}
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #333
+}
+
+ul {
+    list-style: none;
+
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Utility Classes */
+.bg-primary {
+    background-color: var(--primary-color);
+    color: #333;
+}
+
+.bg-dark {
+    background-color: var(--dark-color);
+    color: #fff;
+}
+
+.bg-dark .bg-primary {
+    padding: 0 0.6rem
+}
+
+.bg-primary .bg-dark {
+    padding: 0 0.6rem
+}
+
+.btn {
+    padding: 1rem 2rem;
+    margin-top: 30px;
+    background: #fff;
+    border: 1px solid #333;
+    cursor: pointer;
+    font-size: inherit;
+    font-family: inherit;
+}
+/* CONTAINER */
+.container {
+    max-width: var(--container-normal);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.container-lg {
+    max-width: var(--container-wide);
+}
+
+.container-sm {
+    max-width: var(--container-narrow);
+    margin: auto;
+}
+
+/* HEADER  */
+
+header {
+    margin: 1.5rem auto;
+}
+header img {
+    width: 130px;
+}
+
+header .header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .main-menu {
+    display: flex;
+    gap: 1rem;
+}
+
+header .main-menu a {
+    padding: 0.5rem 1rem;
+}
+
+header .main-menu a:hover {
+    background-color: var(--primary-color);
+}
+
+header .main-menu .current {
+    background-color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* HERO */
+
+.hero {
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero h2 {
+    font-size: 3rem;
+    font-weight: normal;
+    line-height: 1.4;
+    text-align: center;
+    /* margin: 13rem auto; */
+
+
+}
+/* GALLERY */
+
+.gallery .gallery-flex {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.gallery-item {
+    width: calc(33.333% - 20px);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+.gallery-item:hover {
+    opacity: 0.9;
+}
+
+.gallery-item img {
+    border-radius: 10px;
+}
+
+/* FOOTER  */
+footer {
+    border-top: 1px solid #bdbdbd;
+    margin: 2.5rem auto;
+    padding: 2rem 0;
+}
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-flex img {
+    width: 130px;
+}
+
+footer ul {
+    margin-top: 1rem;
+}
+footer i {
+    font-size: 2rem;
+}
+
+/* ------------------ABOUT--------------- */
+/* SERVICES  */
+.services {
+    color: #fff;
+    padding: 3rem 0 4rem
+}
+
+.services h2 {
+    text-align: center;
+}
+
+.services-flex {
+    display: flex;
+    margin-top: 2rem;
+    gap: 25px;
+}
+
+.services-flex p {
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+/* TEAM  */
+
+.our-team {
+    padding: 3rem 0 4rem;
+}
+
+.our-team h2{
+    font-size: 1.6rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.team-flex {
+    display: flex;
+    gap: 20px;
+}
+.our-team img {
+    border-radius: 10px;
+}
+
+/* -------------ABOUT------------- */
+.hero .text h2 {
+    color: #fff;
+}
+
+/* CONTACT US  */
+
+.visually-hidden {
+  border: 0;
+  clip-path: inset(50%);
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.contact {
+    padding: 3rem 0 4rem;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 2rem;
+}
+
+.contact p {
+    margin: 2rem 0;
+}
+.contact form input, 
+.contact form textarea {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #333;
+    padding: 1rem 0;
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.contact form input:focus, 
+.contact form textarea:focus {
+    outline: 0;
+}
+
+.contact form textarea {
+    height: 200px;
+}
+
+.contact form button {
+    width: 100%;
+    /* padding: 1rem 2rem;
+    margin-top: 30px;
+    background: #fff;
+    border: 1px solid #333;
+    cursor: pointer;
+    font-size: inherit;
+    font-family: inherit; */
+}
+
+.contact form button:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+
+/* Media Queries  */
+@media screen and (max-width: 768px) {
+    header .header-flex {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .hero {
+        height: 300px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .gallery-item {
+        width: calc(50% - 20px);
+    }
+
+    .footer-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-flex img {
+        margin-bottom: 2rem;
+    }
+
+    footer ul {
+      margin-bottom: 2rem;  
+    }
+
+    .services-flex {
+        flex-direction: column;
+        
+    }
+
+    .team-flex {
+        flex-direction: column;
+    }
+    .team-member {
+        text-align: center;
+    }
+}
+
